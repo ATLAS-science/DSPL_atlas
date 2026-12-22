@@ -1,24 +1,24 @@
-edition,year,kind,title,people,session,programme
-5,2011,paper,Dynamic delta-oriented programming,Ferruccio Damiani; Ina Schaefer,,dspl2011.txt
-5,2011,paper,Dynamic software adaptation for service-oriented product lines,Hassan Gomaa; Koji Hashimoto,,dspl2011.txt
-5,2011,paper,Knowledge evolution in autonomic software product lines,Nadeem Abbas; Jesper Andersson; Danny Weyns,,dspl2011.txt
-5,2011,paper,Performance property prediction supporting variability for adaptive mobile systems,Gunnar Brataas; Shanshan Jiang; Roland Reichle; Kurt Geihs,,dspl2011.txt
-6,2012,paper,Dynamic delta modeling,Michiel Helvensteijn,,dspl2012.txt
-6,2012,paper,Reducing feature models to improve runtime adaptivity on resource limited devices,Karsten Saller; Sebastian Oster; Andy Schürr; Julia Schroeter; Malte Lochau,,dspl2012.txt
-6,2012,paper,Runtime variability for dynamic reconfiguration in wireless sensor network product lines,Óscar Ortiz; Ana Belén García; Rafael Capilla; Jan Bosch; Mike Hinchey,,dspl2012.txt
-6,2012,paper,Towards model-centric engineering of a dynamic access control product line,Mahdi Derakhshanmanesh; Mazeiar Salehie; Jürgen Ebert,,dspl2012.txt
-7,2013,paper,Context-aware DSPLs: Model-based runtime adaptation for resource-constrained systems,Karsten Saller; Malte Lochau; Ingo Reimund,,dspl2013.txt
-7,2013,paper,Dynamic feature deployment and composition for dynamic software product lines,Jaejoon Lee,,dspl2013.txt
-7,2013,paper,Architectural reasoning for dynamic software product lines,Nadeem Abbas; Jesper Andersson,,dspl2013.txt
-8,2014,paper,Context variability modeling for runtime configuration of service-based dynamic software product lines,Aitor Murguzur; Rafael Capilla; Salvador Trujillo; Óscar Ortiz; Roberto E. Lopez-Herrejon,,dspl2014.txt
-8,2014,paper,Resource-optimizing adaptation for big data applications,Holger Eichelberger; Klaus Schmid,,dspl2014.txt
-8,2014,invited,Variability: From software product lines to self-adaptive systems,Danny Weyns,,dspl2014.txt
-8,2014,invited,From feature modeling to context variability modeling,Rafael Capilla,,dspl2014.txt
-9,2016,paper,Function Multiverses for Dynamic Variability,Valentin Rothberg; Christian Dietrich; Alexander Graf; Daniel Lohmann,,dspl2016.txt
-9,2016,paper,A Runtime Variability Mechanism Based on Supertypes,Rafael Capilla; Alejandro Valdezate; Francisco J. Díaz,,dspl2016.txt
-9,2016,paper,A Matter of the Mix: Integration of Compile and Runtime Variability,Holger Eichelberger,,dspl2016.txt
-10,2017,keynote,10 Years of Dynamic Software Product Lines,Eduardo Almeida,,dspl2017.txt
-10,2017,paper,An approach for managing a distributed feature model to evolve self-adaptive dynamic software product lines,Bruno Iizuka Moritani; Jaejoon Lee,,dspl2017.txt
-10,2017,paper,A Realization Effort Estimation Model for Dynamic Software Product Lines,Ethan T. McGee; John D. McGregor,,dspl2017.txt
-10,2017,paper,Orchestration of Dynamic Service Product Lines with Featured Modal Contract Automata,Davide Basile; Maurice H. ter Beek; Felicita Di Giandomenico; Stefania Gnesi,,dspl2017.txt
-10,2017,paper,Variable Recovery and Adaptation Connectors for Dynamic Software Product Lines,Emad Albassam; Hassan Gomaa; Daniel A. Menascé,,dspl2017.txt
+edition,year,kind,title,people,session,track,programme
+5,2011,paper,Dynamic delta-oriented programming,Ferruccio Damiani; Ina Schaefer,,,dspl2011.txt
+5,2011,paper,Dynamic software adaptation for service-oriented product lines,Hassan Gomaa; Koji Hashimoto,,,dspl2011.txt
+5,2011,paper,Knowledge evolution in autonomic software product lines,Nadeem Abbas; Jesper Andersson; Danny Weyns,,,dspl2011.txt
+5,2011,paper,Performance property prediction supporting variability for adaptive mobile systems,Gunnar Brataas; Shanshan Jiang; Roland Reichle; Kurt Geihs,,,dspl2011.txt
+6,2012,paper,Dynamic delta modeling,Michiel Helvensteijn,,,dspl2012.txt
+6,2012,paper,Reducing feature models to improve runtime adaptivity on resource limited devices,Karsten Saller; Sebastian Oster; Andy Schürr; Julia Schroeter; Malte Lochau,,,dspl2012.txt
+6,2012,paper,Runtime variability for dynamic reconfiguration in wireless sensor network product lines,Óscar Ortiz; Ana Belén García; Rafael Capilla; Jan Bosch; Mike Hinchey,,,dspl2012.txt
+6,2012,paper,Towards model-centric engineering of a dynamic access control product line,Mahdi Derakhshanmanesh; Mazeiar Salehie; Jürgen Ebert,,,dspl2012.txt
+7,2013,paper,Context-aware DSPLs: Model-based runtime adaptation for resource-constrained systems,Karsten Saller; Malte Lochau; Ingo Reimund,,,dspl2013.txt
+7,2013,paper,Dynamic feature deployment and composition for dynamic software product lines,Jaejoon Lee,,,dspl2013.txt
+7,2013,paper,Architectural reasoning for dynamic software product lines,Nadeem Abbas; Jesper Andersson,,,dspl2013.txt
+8,2014,paper,Context variability modeling for runtime configuration of service-based dynamic software product lines,Aitor Murguzur; Rafael Capilla; Salvador Trujillo; Óscar Ortiz; Roberto E. Lopez-Herrejon,,,dspl2014.txt
+8,2014,paper,Resource-optimizing adaptation for big data applications,Holger Eichelberger; Klaus Schmid,,,dspl2014.txt
+8,2014,invited,Variability: From software product lines to self-adaptive systems,Danny Weyns,,,dspl2014.txt
+8,2014,invited,From feature modeling to context variability modeling,Rafael Capilla,,,dspl2014.txt
+9,2016,paper,Function Multiverses for Dynamic Variability,Valentin Rothberg; Christian Dietrich; Alexander Graf; Daniel Lohmann,,,dspl2016.txt
+9,2016,paper,A Runtime Variability Mechanism Based on Supertypes,Rafael Capilla; Alejandro Valdezate; Francisco J. Díaz,,,dspl2016.txt
+9,2016,paper,A Matter of the Mix: Integration of Compile and Runtime Variability,Holger Eichelberger,,,dspl2016.txt
+10,2017,keynote,10 Years of Dynamic Software Product Lines,Eduardo Almeida,,,dspl2017.txt
+10,2017,paper,An approach for managing a distributed feature model to evolve self-adaptive dynamic software product lines,Bruno Iizuka Moritani; Jaejoon Lee,,,dspl2017.txt
+10,2017,paper,A Realization Effort Estimation Model for Dynamic Software Product Lines,Ethan T. McGee; John D. McGregor,,,dspl2017.txt
+10,2017,paper,Orchestration of Dynamic Service Product Lines with Featured Modal Contract Automata,Davide Basile; Maurice H. ter Beek; Felicita Di Giandomenico; Stefania Gnesi,,,dspl2017.txt
+10,2017,paper,Variable Recovery and Adaptation Connectors for Dynamic Software Product Lines,Emad Albassam; Hassan Gomaa; Daniel A. Menascé,,,dspl2017.txt

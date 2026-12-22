@@ -1,0 +1,7 @@
+# DSPL 2016 (9th DSPL), held with SASO 2016
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Function Multiverses for Dynamic Variability | Valentin Rothberg {Valentin Rothberg Dblpbdexigef}; Christian Dietrich {Christian Dietrich Dblpdaxfjfgyb}; Alexander Graf {Alexander Graf Dblpbiixjgdf}; Daniel Lohmann {Daniel Lohmann Dblpfhxigd}
+A Runtime Variability Mechanism Based on Supertypes | Rafael Capilla {Rafael Capilla Dblpafxehaf}; Alejandro Valdezate {Alejandro Valdezate Dblpbjjxdjee}; Francisco J. Díaz {Francisco J. Díaz Dblpgfxhaec}
+A Matter of the Mix: Integration of Compile and Runtime Variability | Holger Eichelberger {Holger Eichelberger Dblpcbxcbjf}

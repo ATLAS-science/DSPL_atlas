@@ -1,0 +1,46 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:aitor-murguzur-dblpbdbxdfah, dblp: "131/3507"}
+  - {id: name:alejandro-valdezate-dblpbjjxdjee, dblp: "199/3944"}
+  - {id: name:alexander-graf-dblpbiixjgdf, dblp: "188/9635"}
+  - {id: name:andy-schurr-dblpsxandyschurr, dblp: "s/AndySchurr"}
+  - {id: name:christian-dietrich-dblpdaxfjfgyb, dblp: "30/5956-1"}
+  - {id: name:daniel-a-menasce-dblpmxdamenasce, dblp: "m/DAMenasce"}
+  - {id: name:daniel-lohmann-dblpfhxigd, dblp: "57/863"}
+  - {id: name:danny-weyns-dblpwxdannyweyns, dblp: "w/DannyWeyns"}
+  - {id: name:davide-basile-dblpbdfxabcj, dblp: "135/0129"}
+  - {id: name:emad-albassam-dblpbfaxdbhj, dblp: "150/3179"}
+  - {id: name:felicita-di-giandomenico-dblpghxjeh, dblp: "67/947"}
+  - {id: name:ferruccio-damiani-dblpbjxehec, dblp: "19/4742"}
+  - {id: name:francisco-j-diaz-dblpgfxhaec, dblp: "65/7042"}
+  - {id: name:gunnar-brataas-dblpehxfhcf, dblp: "47/5725"}
+  - {id: name:hassan-gomaa-dblpfdxbdj, dblp: "53/139"}
+  - {id: name:holger-eichelberger-dblpcbxcbjf, dblp: "21/2195"}
+  - {id: name:ina-schaefer-dblpadxeeie, dblp: "03/4484"}
+  - {id: name:jaejoon-lee-dblphjxffai, dblp: "79/5508"}
+  - {id: name:jan-bosch-dblpgaxgief, dblp: "60/6845"}
+  - {id: name:jesper-andersson-dblpejxgcbc, dblp: "49/6212"}
+  - {id: name:john-d-mcgregor-dblpmxjohndmcgregor, dblp: "m/JohnDMcGregor"}
+  - {id: name:klaus-schmid-dblpcjxdba, dblp: "29/310"}
+  - {id: name:koji-hashimoto-dblpjfxdfhh, dblp: "95/3577"}
+  - {id: name:kurt-geihs-dblpgxkurtgeihs, dblp: "g/KurtGeihs"}
+  - {id: name:malte-lochau-dblpccxdeee, dblp: "22/3444"}
+  - {id: name:maurice-h-ter-beek-dblpbxmhterbeek, dblp: "b/MHterBeek"}
+  - {id: name:mazeiar-salehie-dblpgfxefeg, dblp: "65/4546"}
+  - {id: name:mike-hinchey-dblphxmichaelghinchey, dblp: "h/MichaelGHinchey"}
+  - {id: name:rafael-capilla-dblpafxehaf, dblp: "05/4705"}
+  - {id: name:roberto-e-lopez-herrejon-dblpfgxejh, dblp: "56/497"}
+  - {id: name:roland-reichle-dblpdexfgba, dblp: "34/5610"}
+  - {id: name:salvador-trujillo-dblpajxebea, dblp: "09/4140"}
+  - {id: name:stefania-gnesi-dblpgxstefaniagnesi, dblp: "g/StefaniaGnesi"}
+  - {id: name:valentin-rothberg-dblpbdexigef, dblp: "134/8645"}

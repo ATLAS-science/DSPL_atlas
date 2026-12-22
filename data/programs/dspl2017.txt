@@ -1,0 +1,9 @@
+# DSPL 2017 (10th DSPL), held with SPLC 2017
+# source: https://sites.lero.ie/dspl2017/programme.html; the ACM record (DOI 10.1145/3109729) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+@keynote 10 Years of Dynamic Software Product Lines | Eduardo Almeida
+An approach for managing a distributed feature model to evolve self-adaptive dynamic software product lines | Bruno Iizuka Moritani; Jaejoon Lee {Jaejoon Lee Dblphjxffai}
+A Realization Effort Estimation Model for Dynamic Software Product Lines | Ethan T. McGee; John D. McGregor {John D. McGregor Dblpmxjohndmcgregor}
+Orchestration of Dynamic Service Product Lines with Featured Modal Contract Automata | Davide Basile {Davide Basile Dblpbdfxabcj}; Maurice H. ter Beek {Maurice H. ter Beek Dblpbxmhterbeek}; Felicita Di Giandomenico {Felicita Di Giandomenico Dblpghxjeh}; Stefania Gnesi {Stefania Gnesi Dblpgxstefaniagnesi}
+Variable Recovery and Adaptation Connectors for Dynamic Software Product Lines | Emad Albassam {Emad Albassam Dblpbfaxdbhj}; Hassan Gomaa {Hassan Gomaa Dblpfdxbdj}; Daniel A. Menascé {Daniel A. Menascé Dblpmxdamenasce}

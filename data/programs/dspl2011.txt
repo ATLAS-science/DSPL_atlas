@@ -1,0 +1,8 @@
+# DSPL 2011 (5th DSPL), held with SPLC 2011
+# source: the ACM record (DOI 10.1145/2019136) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Dynamic delta-oriented programming | Ferruccio Damiani {Ferruccio Damiani Dblpbjxehec}; Ina Schaefer {Ina Schaefer Dblpadxeeie}
+Dynamic software adaptation for service-oriented product lines | Hassan Gomaa {Hassan Gomaa Dblpfdxbdj}; Koji Hashimoto {Koji Hashimoto Dblpjfxdfhh}
+Knowledge evolution in autonomic software product lines | Nadeem Abbas; Jesper Andersson {Jesper Andersson Dblpejxgcbc}; Danny Weyns {Danny Weyns Dblpwxdannyweyns}
+Performance property prediction supporting variability for adaptive mobile systems | Gunnar Brataas {Gunnar Brataas Dblpehxfhcf}; Shanshan Jiang; Roland Reichle {Roland Reichle Dblpdexfgba}; Kurt Geihs {Kurt Geihs Dblpgxkurtgeihs}

@@ -1,6 +1,6 @@
 # DSPL Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/DSPL_atlas/**
+**Open the atlas: https://atlas-science.github.io/DSPL_atlas/**
 
 A map of the people of **the International Workshop on Dynamic Software Product Lines (DSPL)**: a workshop on families of programs that change their own set of features while they run.
 

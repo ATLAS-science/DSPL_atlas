@@ -3,8 +3,8 @@ id: dspl
 short: "DSPL"
 name: "International Workshop on Dynamic Software Product Lines"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/DSPL_atlas
-site: https://zebozebo702.github.io/DSPL_atlas/
+repo: https://github.com/ATLAS-science/DSPL_atlas
+site: https://atlas-science.github.io/DSPL_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at the International Workshop on Dynamic Software Product Lines (DSPL):
   a workshop on families of programs that change their own set of features while they run. It met with the software product line conference SPLC from 2007 to 2014 and in 2017, and with SASO in Augsburg in 2016.

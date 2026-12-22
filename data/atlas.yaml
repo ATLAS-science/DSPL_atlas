@@ -1,0 +1,21 @@
+# Settings of the DSPL atlas. Read by tools/build_atlas.py.
+id: dspl
+short: "DSPL"
+name: "International Workshop on Dynamic Software Product Lines"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/DSPL_atlas
+site: https://zebozebo702.github.io/DSPL_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at the International Workshop on Dynamic Software Product Lines (DSPL):
+  a workshop on families of programs that change their own set of features while they run. It met with the software product line conference SPLC from 2007 to 2014 and in 2017, and with SASO in Augsburg in 2016.
+  It has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp and from the publishers' records.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2007-2010, and most keynotes, sessions and session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

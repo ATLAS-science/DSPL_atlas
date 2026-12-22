@@ -1,0 +1,12 @@
+# One row per edition of DSPL. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2007	1	splc		Kyoto, Japan	
+2	2008	2	splc		Limerick, Ireland	
+3	2009	3	splc		San Francisco, CA, USA	
+4	2010	4	splc		Jeju Island, South Korea	
+5	2011	5	splc	August 2011	Munich, Germany	https://doi.org/10.1145/2019136
+6	2012	6	splc	September 2012	Salvador, Brazil	https://doi.org/10.1145/2364412
+7	2013	7	splc	August 2013	Tokyo, Japan	https://doi.org/10.1145/2499777
+8	2014	8	splc	September 15, 2014	Florence, Italy	https://doi.org/10.1145/2647908
+9	2016	9	saso	September 16, 2016	Augsburg, Germany	https://ieeexplore.ieee.org/xpl/conhome/7784661/proceeding
+10	2017	10	splc	September 2017	Sevilla, Spain	https://doi.org/10.1145/3109729

@@ -1,0 +1,7 @@
+# DSPL 2013 (7th DSPL), held with SPLC 2013
+# source: the ACM record (DOI 10.1145/2499777) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Context-aware DSPLs: Model-based runtime adaptation for resource-constrained systems | Karsten Saller; Malte Lochau {Malte Lochau Dblpccxdeee}; Ingo Reimund
+Dynamic feature deployment and composition for dynamic software product lines | Jaejoon Lee {Jaejoon Lee Dblphjxffai}
+Architectural reasoning for dynamic software product lines | Nadeem Abbas; Jesper Andersson {Jesper Andersson Dblpejxgcbc}

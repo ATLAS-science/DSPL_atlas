@@ -1,0 +1,25 @@
+# One row per programme item of DSPL. Read by tools/import_items.py. edition: the year (2010b = the second edition of 2010).
+edition	kind	title	people	source
+2011	paper	Dynamic delta-oriented programming	Ferruccio Damiani#19/4742;Ina Schaefer#03/4484	https://doi.org/10.1145/2019136.2019175
+2011	paper	Dynamic software adaptation for service-oriented product lines	Hassan Gomaa#53/139;Koji Hashimoto#95/3577	https://doi.org/10.1145/2019136.2019176
+2011	paper	Knowledge evolution in autonomic software product lines	Nadeem Abbas#;Jesper Andersson#49/6212;Danny Weyns#w/DannyWeyns	https://doi.org/10.1145/2019136.2019177
+2011	paper	Performance property prediction supporting variability for adaptive mobile systems	Gunnar Brataas#47/5725;Shanshan Jiang#;Roland Reichle#34/5610;Kurt Geihs#g/KurtGeihs	https://doi.org/10.1145/2019136.2019178
+2012	paper	Dynamic delta modeling	Michiel Helvensteijn#	https://doi.org/10.1145/2364412.2364434
+2012	paper	Reducing feature models to improve runtime adaptivity on resource limited devices	Karsten Saller#;Sebastian Oster#;Andy Schürr#s/AndySchurr;Julia Schroeter#;Malte Lochau#22/3444	https://doi.org/10.1145/2364412.2364435
+2012	paper	Runtime variability for dynamic reconfiguration in wireless sensor network product lines	Óscar Ortiz#;Ana Belén García#;Rafael Capilla#05/4705;Jan Bosch#60/6845;Mike Hinchey#h/MichaelGHinchey	https://doi.org/10.1145/2364412.2364436
+2012	paper	Towards model-centric engineering of a dynamic access control product line	Mahdi Derakhshanmanesh#;Mazeiar Salehie#65/4546;Jürgen Ebert#	https://doi.org/10.1145/2364412.2364437
+2013	paper	Context-aware DSPLs: Model-based runtime adaptation for resource-constrained systems	Karsten Saller#;Malte Lochau#22/3444;Ingo Reimund#	https://doi.org/10.1145/2499777.2500716
+2013	paper	Dynamic feature deployment and composition for dynamic software product lines	Jaejoon Lee#79/5508	https://doi.org/10.1145/2499777.2500717
+2013	paper	Architectural reasoning for dynamic software product lines	Nadeem Abbas#;Jesper Andersson#49/6212	https://doi.org/10.1145/2499777.2500718
+2014	paper	Context variability modeling for runtime configuration of service-based dynamic software product lines	Aitor Murguzur#131/3507;Rafael Capilla#05/4705;Salvador Trujillo#09/4140;Óscar Ortiz#;Roberto E. Lopez-Herrejon#56/497	https://doi.org/10.1145/2647908.2655957
+2014	paper	Resource-optimizing adaptation for big data applications	Holger Eichelberger#21/2195;Klaus Schmid#29/310	https://doi.org/10.1145/2647908.2655958
+2014	invited	Variability: From software product lines to self-adaptive systems	Danny Weyns#w/DannyWeyns	https://doi.org/10.1145/2647908.2655959
+2014	invited	From feature modeling to context variability modeling	Rafael Capilla#05/4705	https://doi.org/10.1145/2647908.2655960
+2016	paper	Function Multiverses for Dynamic Variability	Valentin Rothberg#134/8645;Christian Dietrich#30/5956-1;Alexander Graf#188/9635;Daniel Lohmann#57/863	dblp:conf/saso/Rothberg0GL16
+2016	paper	A Runtime Variability Mechanism Based on Supertypes	Rafael Capilla#05/4705;Alejandro Valdezate#199/3944;Francisco J. Díaz#65/7042	dblp:conf/saso/CapillaVD16
+2016	paper	A Matter of the Mix: Integration of Compile and Runtime Variability	Holger Eichelberger#21/2195	dblp:conf/saso/Eichelberger16
+2017	keynote	10 Years of Dynamic Software Product Lines	Eduardo Almeida#	https://sites.lero.ie/dspl2017/programme.html
+2017	paper	An approach for managing a distributed feature model to evolve self-adaptive dynamic software product lines	Bruno Iizuka Moritani#;Jaejoon Lee#79/5508	https://doi.org/10.1145/3109729.3109743
+2017	paper	A Realization Effort Estimation Model for Dynamic Software Product Lines	Ethan T. McGee#;John D. McGregor#m/JohnDMcGregor	https://doi.org/10.1145/3109729.3109740
+2017	paper	Orchestration of Dynamic Service Product Lines with Featured Modal Contract Automata	Davide Basile#135/0129;Maurice H. ter Beek#b/MHterBeek;Felicita Di Giandomenico#67/947;Stefania Gnesi#g/StefaniaGnesi	https://doi.org/10.1145/3109729.3109741
+2017	paper	Variable Recovery and Adaptation Connectors for Dynamic Software Product Lines	Emad Albassam#150/3179;Hassan Gomaa#53/139;Daniel A. Menascé#m/DAMenasce	https://doi.org/10.1145/3109729.3109742

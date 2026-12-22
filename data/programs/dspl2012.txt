@@ -1,0 +1,8 @@
+# DSPL 2012 (6th DSPL), held with SPLC 2012
+# source: the ACM record (DOI 10.1145/2364412) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Dynamic delta modeling | Michiel Helvensteijn
+Reducing feature models to improve runtime adaptivity on resource limited devices | Karsten Saller; Sebastian Oster; Andy Schürr {Andy Schürr Dblpsxandyschurr}; Julia Schroeter; Malte Lochau {Malte Lochau Dblpccxdeee}
+Runtime variability for dynamic reconfiguration in wireless sensor network product lines | Óscar Ortiz; Ana Belén García; Rafael Capilla {Rafael Capilla Dblpafxehaf}; Jan Bosch {Jan Bosch Dblpgaxgief}; Mike Hinchey {Mike Hinchey Dblphxmichaelghinchey}
+Towards model-centric engineering of a dynamic access control product line | Mahdi Derakhshanmanesh; Mazeiar Salehie {Mazeiar Salehie Dblpgfxefeg}; Jürgen Ebert
